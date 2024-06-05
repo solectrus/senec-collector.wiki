@@ -1,5 +1,3 @@
-### SENEC-Collector Configuration
-
 This page provides an explanation for each variable in the `.env` file.
 
 #### Getting measurement data 
