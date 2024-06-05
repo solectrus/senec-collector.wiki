@@ -5,6 +5,8 @@ This page provides an explanation for each variable in the `.env` file.
 - **SENEC_ADAPTER**
 
    - Specifies the operating mode. Possible values are `local` or `cloud`. Default is `local`
+   - `local` is possible for SENEC.Home V2.1 and SENEC.Home V3, but **not** for SENEC.Home 4
+   - `cloud` is possible for SENEC.Home V2.1, SENEC.Home V3 **and** for SENEC.Home 4
 
 - **SENEC_HOST** (when `SENEC_ADAPTER` is `local`)
 
